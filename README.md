@@ -9,16 +9,16 @@ JobTrack helps users maintain job application records, monitor application progr
 ## Features
 
 - **Dashboard:** View application statistics and status summaries.
-- **Add Application:** Store company, role, location, applied date, job URL, description, and notes.
-- **View Applications:** Access saved job application records.
+- **Add Application:** Store company, job role, location, applied date, job URL, description, and notes.
+- **View Applications:** Access all saved job application records.
 - **Edit Application:** Update existing application details.
 - **Delete Application:** Remove application records.
 - **Search:** Find applications easily.
-- **Status Filter:** Filter applications by status.
+- **Status Filter:** Filter applications by their current status.
 - **Analytics:** Monitor job application progress.
 - **Settings:** Manage application preferences.
 - **Dark Mode:** Switch between light and dark themes.
-- **Form Validation:** Validate application details.
+- **Form Validation:** Validate application details before submission.
 - **MongoDB Integration:** Persist application records in the database.
 
 ## Technology Stack
@@ -84,7 +84,7 @@ npm install
 
 ### 3. Install Backend Dependencies
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd server
@@ -94,6 +94,8 @@ npm install
 ### 4. Configure Environment Variables
 
 Create a `.env` file inside the `server` folder.
+
+Add the following:
 
 ```env
 PORT=5000
@@ -165,5 +167,10 @@ Selected suggestions were reviewed, implemented, and checked during development.
 
 ## Known Limitations
 
-- User authentication is
+- User authentication is not implemented.
+- Automated test cases are not configured.
+- A valid MongoDB connection is required to run the backend.
 
+## Author
+
+**Gunji Sravanthi**
