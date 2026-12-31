@@ -4,21 +4,21 @@ A full-stack MERN application designed to help users manage, organize, and track
 
 ## Overview
 
-JobTrack allows users to maintain their job application records, monitor application progress, and analyze their job search activities through an interactive dashboard.
+JobTrack helps users maintain job application records, monitor application progress, and analyze their job search activities through an interactive dashboard.
 
 ## Features
 
 - **Dashboard:** View application statistics and status summaries.
-- **Add Application:** Store company, job role, location, applied date, job URL, description, and notes.
-- **View Applications:** Access all saved job application records.
+- **Add Application:** Store company, role, location, applied date, job URL, description, and notes.
+- **View Applications:** Access saved job application records.
 - **Edit Application:** Update existing application details.
 - **Delete Application:** Remove application records.
 - **Search:** Find applications easily.
-- **Status Filter:** Filter applications by their current status.
+- **Status Filter:** Filter applications by status.
 - **Analytics:** Monitor job application progress.
 - **Settings:** Manage application preferences.
 - **Dark Mode:** Switch between light and dark themes.
-- **Form Validation:** Validate application details before submission.
+- **Form Validation:** Validate application details.
 - **MongoDB Integration:** Persist application records in the database.
 
 ## Technology Stack
@@ -39,8 +39,7 @@ JobTrack allows users to maintain their job application records, monitor applica
 ## Project Structure
 
 ```text
-Job_Application_Tracker/
-│
+JobTrack-MERN/
 ├── client/
 │   ├── src/
 │   │   ├── App.jsx
@@ -72,8 +71,8 @@ Job_Application_Tracker/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Job_Application_Tracker
+git clone https://github.com/sravanthigunji/JobTrack-MERN.git
+cd JobTrack-MERN
 ```
 
 ### 2. Install Frontend Dependencies
@@ -101,21 +100,23 @@ PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Add your MongoDB connection string. Do not upload `.env` or database credentials to GitHub.
+Replace the placeholder with your MongoDB connection string. Never upload `.env` or database credentials to GitHub.
 
 ### 5. Start the Backend
 
-From the `server` directory:
+From the project root:
 
 ```bash
+cd server
 npm start
 ```
 
 ### 6. Start the Frontend
 
-From the `client` directory:
+Open another terminal from the project root:
 
 ```bash
+cd client
 npm run dev
 ```
 
@@ -131,7 +132,7 @@ npm run build
 
 The production files will be generated in `client/dist`.
 
-**Build Verification:** Frontend production build completed successfully.
+**Build Verification:** The frontend production build completed successfully.
 
 ## Testing
 
@@ -160,15 +161,9 @@ The review highlighted areas such as:
 - Delete action handling.
 - API response handling.
 
-Relevant suggestions were reviewed, and selected improvements were implemented and checked during development.
+Selected suggestions were reviewed, implemented, and checked during development.
 
 ## Known Limitations
 
-- User authentication is not implemented.
-- Automated test cases are not configured.
-- A valid MongoDB connection is required to run the backend.
-
-## Author
-
-**Gunji Sravanthi**
+- User authentication is
 
