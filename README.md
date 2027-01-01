@@ -247,12 +247,19 @@ Selected suggestions were reviewed before implementation. Changes were independe
 
 ### Code0 Review and Verification
 
-| Area reviewed | Verification approach |
-|---|---|
-| Backend validation | Reviewed validation logic and checked application input handling. |
-| Error handling | Reviewed API error responses and backend behaviour. |
-| React state management | Checked application updates after editing records. |
-| Delete handling | Checked application behaviour during delete operations. |
+### Code0 Review and Verification
+
+Code0 was used as an AI-assisted code review tool to understand the existing JobTrack implementation, identify potential issues, and evaluate possible improvements. No project files were automatically modified during these reviews.
+
+| No. | Code0 activity | What Code0 helped review | Independent verification and outcome |
+|---|---|---|---|
+| 1 | MERN Architecture Analysis | Reviewed frontend and backend folder structure, React components, MongoDB model, CRUD APIs, and data flow. | Inspected the project files and understood how React communicates with Express and MongoDB. |
+| 2 | React State Management Review | Analyzed how application records are updated after PUT requests and how dashboard statistics are calculated. | Checked `App.jsx` and confirmed that the updated API response replaces the matching application in React state. |
+| 3 | Code Quality and Security Review | Reviewed duplicate prevention, input validation, state management, API handling, and security concerns. | Inspected the route handlers, model, and frontend implementation. Identified areas for future improvement. |
+| 4 | API Error Handling Review | Examined GET, POST, PUT, and DELETE error handling, MongoDB connection failures, form validation, and loading states. | Reviewed the API routes, server startup code, and frontend request handlers. Identified missing loading and user-friendly error feedback in some paths. |
+| 5 | Backend Validation Review | Checked malformed JSON, invalid request bodies, duplicate handling, optional fields, and database startup failures. | Reviewed `server.js`, `applicationRoutes.js`, and `Application.js`. Identified validation and error-handling edge cases. |
+
+**Outcome:** Code0 helped identify potential bugs, understand the existing implementation, and improve awareness of code quality and maintainability. All findings were reviewed against the project source code. The developer remained responsible for understanding and verifying the implementation.
 
 ## 10. Known Limitations
 
