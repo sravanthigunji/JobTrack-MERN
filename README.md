@@ -216,6 +216,13 @@ The following workflows were manually checked during development:
 - Switching between light and dark modes.
 - Checking frontend production build.
 
+## Validation performed: 
+
+ - Checked required form fields.
+ - Reviewed API request and response handling.
+ - Reviewed backend validation and error-handling logic.
+ - Verified that application changes are reflected in the frontend.
+
 ### Production Build
 
 The frontend production build was verified successfully using:
